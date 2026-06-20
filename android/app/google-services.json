@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413057077676",
+    "project_id": "dimas-remidi-pab",
+    "storage_bucket": "dimas-remidi-pab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413057077676:android:7ebe5ecad5b46e4e7aaa09",
+        "android_client_info": {
+          "package_name": "com.example.dimasdef_remidi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt8DsGSinh6SztTpX71rmOl_xgda14dhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
